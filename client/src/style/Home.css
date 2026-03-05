@@ -32,3 +32,17 @@
   object-fit: cover;
   border-radius: 4px;
 }
+
+.no-results {
+  text-align: center;
+  padding: 50px;
+  color: #777;
+  border: 2px dashed #ddd;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.no-results h3 {
+  font-size: 22px;
+  color: #333;
+}

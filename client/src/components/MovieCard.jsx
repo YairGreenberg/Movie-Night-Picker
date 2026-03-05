@@ -5,7 +5,7 @@ const MovieCard = ({ movie }) => {
   return (
     <Link to={`/movie/${movie.imdbID}`} className="movie-card-link">
       <div className="movie-card">
-        <img src={movie.Poster} alt={movie.Title} />
+        <img src={movie.Images} alt={movie.Title} />
         <h3>{movie.Title}</h3>
           <p>{movie.Year}</p>
       <p>{movie.Runtime}</p>
